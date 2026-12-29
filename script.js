@@ -18,7 +18,7 @@ mainNav.querySelectorAll("a").forEach((link) => {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 document.getElementById("contactForm").addEventListener("submit", (event) => {
-  event.preventEvent();
+  event.preventDefault();
   const name = document.getElementById("name").value.trim();
   const service = document.getElementById("service").value;
   const message = document.getElementById("message").value.trim();
